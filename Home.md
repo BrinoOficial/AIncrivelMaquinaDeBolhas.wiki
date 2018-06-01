@@ -34,6 +34,8 @@ Aqui está o exemplo do circuito que montamos:
 
 Para que a maquina possa mergulhar a argola e depois leva-la ate o "ventilador" optamos por um pequeno braço robótico. No caso ele foi impresso em 3D e usa dois servos motores. O modelo usado esta disponivel em  [thingverse](https://www.thingiverse.com/thing:708819) e foi feito por [fbuenonet](https://www.thingiverse.com/fbuenonet/about). Após montado, ele foi fixado em uma madeira MDF que será usada como base.
 
+![Pan Tilt](https://raw.githubusercontent.com/BrinoOficial/AIncrivelMaquinaDeBolhas/master/Imagens/PanTilt.JPG)
+
 ### 3. Upload do código ".brpp" ou ".ino" para a placa alvo
 
 Conecte sua placa Arduino ao computador e envie o código para ela. Você pode optar pelo código em Arduino (disponível na pasta "Arduino") ou em Br.ino (disponível na pasta "Brino"), ambos possuem a mesma funcionalidade. Para isso, garanta que você possui o programa necessário para tal, no caso ou o [Arduino](https://www.arduino.cc/en/Main/Software) ou o [Br.ino](http://brino.cc/download).
