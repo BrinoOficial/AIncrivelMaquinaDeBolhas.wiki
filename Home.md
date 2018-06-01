@@ -1,18 +1,7 @@
 # Bem vindo a wiki da AIncrivelMaquinaDeBolhas.
 
-Projeto de uma máquina com braço robótico para fazer bolhas iradas quando um botão irado é pressionado. Macacos me mordam não deixe de fazer esse projeto.
-
-## Quer saber como montar o projeto? Confira agora mesmo a [wiki](https://github.com/BrinoOficial/AIncrivelMaquinaDeBolhas/wiki)!
-
-## Versão
-Desenvolvido no Ubuntu 16.04 LTS 64Bits
-* **Brino** - *3.0.1*
-* **Arduino** - *2:1.0.5*
-
-
-
 ## Sobre:
-Um controle capacitivo para o Retropie utilizando o estilo do Gameboy Color. De modo geral, o Arduino é usado como um joystick que pode ser conectado ao computador por meio de sua porta USB. No caso, foi usado um emulador de GameBoy Color para jogar o título "Super Mario Bros". O mesmo projeto pode ser usado para outros jogos, tomando cuidado apenas para emular os controles corretos.
+Projeto de uma máquina com braço robótico para fazer bolhas iradas quando um botão irado é pressionado. Macacos me mordam não deixe de fazer esse projeto.
 
 ## Passos:
 O Projeto pode ser montado seguindo os passos:
@@ -26,11 +15,15 @@ O Projeto pode ser montado seguindo os passos:
 ## Componentes:
 - 1 x Arduino Uno R3
 - 1 x Cabo USB para Arduino Uno
-- 6 x Resistor de 5MΩ
-- 6 x Capacitores de Cerâmica 101
-- 2 x Botões
+- 2 x Servo motores 9g
+- 1 x Suporte Pan Tilt (Modelo 3D na pasta)
+- 1 x Fan/Cooler 12V
+- 1 x Fonte de alimentação 9V
 - 1 x Fios e protoboard
-- 6 x Batatas, legumes, metais (qualquer coisa para usar como sensor capacitivo)
+- 1 x Módulo Relé
+- 1 x Recipiente para o sabão
+- 1 x Argola para fazer as bolhas
+- 1 x Botão
 
 ## Passo a passo:
 É recomendado que se faça o download do projeto para facilitar seu andamento!
@@ -40,8 +33,6 @@ O Projeto pode ser montado seguindo os passos:
 -ControleCapacitivo.png
 ![ControleCapacitivo_esquematico,png](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/ControleCapacitivo_Esquem%C3%A1tico.png)
 -ControleCapacitivo_Esquemático.png
-
-Obs.: Para ajustar a distância de detecção e a sensibilidade do sensor podem ser usados outros valores de resistores e de capacitores, os adotados no exemplo funcionaram como o esperado.
 
 Aqui está o exemplo do circuito que montamos:
 ![CircuitoBrino.JPG](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/CircuitoBrino.JPG)
@@ -96,10 +87,6 @@ Aqui está como ficou o nosso controle montado:
 
 ![Funcionando.jpg](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/Funcionando.jpg)
 -Funcionando.jpg
-
-
-
-
 
 ## Licença
 
