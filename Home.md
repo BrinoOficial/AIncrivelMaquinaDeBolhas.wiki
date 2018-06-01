@@ -41,11 +41,7 @@ Para que a maquina possa mergulhar a argola e depois leva-la ate o "ventilador" 
 Conecte sua placa Arduino ao computador e envie o código para ela. Você pode optar pelo código em Arduino (disponível na pasta "Arduino") ou em Br.ino (disponível na pasta "Brino"), ambos possuem a mesma funcionalidade. Para isso, garanta que você possui o programa necessário para tal, no caso ou o [Arduino](https://www.arduino.cc/en/Main/Software) ou o [Br.ino](http://brino.cc/download).
 
 ### 4. Se divertir!
-Agora basta usar seu incrível controle para jogar o jogo de sua escolha.
+Agora basta usar sua incrível maquina de bolhas!
 
 Aqui está como ficou o nosso controle montado:
-![ControleCapacitivoBrino.jpg](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/ControleCapacitivoBrino.jpg)
--ControleCapacitivoBrino.jpg
 
-![Funcionando.jpg](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/Funcionando.jpg)
--Funcionando.jpg
