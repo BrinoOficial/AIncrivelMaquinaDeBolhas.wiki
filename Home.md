@@ -22,6 +22,7 @@ O Projeto pode ser montado seguindo os passos:
 - 1 x Recipiente para o sabão
 - 1 x Argola para fazer as bolhas
 - 1 x Botão
+- 1 x Uma base para montar tudo (um pedaço de madeira deve servir)
 
 ## Passo a passo:
 É recomendado que se faça o download do projeto para facilitar seu andamento!
