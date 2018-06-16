@@ -37,6 +37,8 @@ Para que a maquina possa mergulhar a argola e depois leva-la ate o "ventilador" 
 
 ![Pan Tilt](https://raw.githubusercontent.com/BrinoOficial/AIncrivelMaquinaDeBolhas/master/Imagens/PanTilt.JPG)
 
+Usando um pouco de cola quente e fita dupla face é possível fixar as peças necessárias na base. No caso foi usada também uma peça impressa em 3d para fixar a argola ao braço, mas um pedaço de arame, ou outro material disponível, deve servir. A parte elétrica foi montada com os fios e uma prototipar.
+
 ### 3. Upload do código "AIncrivelMaquinaDeBolhas.brpp" ou "AIncrivelMaquinaDeBolhas.ino" para a placa alvo
 
 Conecte sua placa Arduino ao computador e envie o código para ela. Você pode optar pelo código em Arduino (disponível na pasta "Arduino") ou em Br.ino (disponível na pasta "Brino"), ambos possuem a mesma funcionalidade. Para isso, garanta que você possui o programa necessário para tal, no caso ou o [Arduino](https://www.arduino.cc/en/Main/Software) ou o [Br.ino](http://brino.cc/download).
