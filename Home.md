@@ -16,7 +16,7 @@ O Projeto pode ser montado seguindo os passos:
 - 2 x Servo motores 9g
 - 1 x Suporte Pan Tilt (Modelo 3D na pasta)
 - 1 x Fan/Cooler 12V
-- 1 x Fonte de alimentação 9V
+- 1 x Fonte de alimentação 12V
 - 1 x Fios e protoboard
 - 1 x Módulo Relé
 - 1 x Recipiente para o sabão
