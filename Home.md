@@ -28,6 +28,7 @@ O Projeto pode ser montado seguindo os passos:
 É recomendado que se faça o download do projeto para facilitar seu andamento!
 ### 1. Monte o circuito (Também disponível para o fritzing no arquivo AIncrivelMaquinaDeBolhas.fzz)
 
+![Circuito maquina bolhas](https://raw.githubusercontent.com/BrinoOficial/AIncrivelMaquinaDeBolhas/master/Imagens/AIncrivelMaquinaDeBolhas.png)
 
 Aqui está o exemplo do circuito que montamos:
 
