@@ -49,3 +49,7 @@ Agora basta usar sua incrível maquina de bolhas, aperte o botão e veja a mági
 
 Aqui está como ficou o nosso controle montado:
 
+![Circuito final](https://raw.githubusercontent.com/BrinoOficial/AIncrivelMaquinaDeBolhas/master/Imagens/circuitoBrino.JPG)
+
+![Final.jpg](https://raw.githubusercontent.com/BrinoOficial/AIncrivelMaquinaDeBolhas/master/Imagens/Final.JPG)
+
