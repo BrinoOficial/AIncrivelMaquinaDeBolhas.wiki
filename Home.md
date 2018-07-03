@@ -30,8 +30,6 @@ O Projeto pode ser montado seguindo os passos:
 
 ![Circuito maquina bolhas](https://raw.githubusercontent.com/BrinoOficial/AIncrivelMaquinaDeBolhas/master/Imagens/AIncrivelMaquinaDeBolhas.png)
 
-Aqui está o exemplo do circuito que montamos:
-
 ### 2. Montar o Pan Tilt e a estrutura
 
 Para que a maquina possa mergulhar a argola e depois leva-la ate o "ventilador" optamos por um pequeno braço robótico. No caso ele foi impresso em 3D e usa dois servos motores. O modelo usado esta disponivel em  [thingverse](https://www.thingiverse.com/thing:708819) e foi feito por [fbuenonet](https://www.thingiverse.com/fbuenonet/about). Após montado, ele foi fixado em uma madeira MDF que será usada como base.
